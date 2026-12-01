@@ -1,0 +1,36 @@
+﻿ <-1> 01/12/2026 10:44:46.984     [Info   ] - Starts Loading Component : C:\Temp\412Auto\Add_On\UserFunctionality\UserFunctionality.ecf 
+ <-1> 01/12/2026 10:44:47.005     [Info   ] - Starts Loading Component : System.Windows.Forms 
+ <-1> 01/12/2026 10:44:47.022     [Info   ] - Ends Loading Component : System.Windows.Forms 
+ <-1> 01/12/2026 10:44:47.024     [Info   ] - Starts Loading Component : System.Drawing 
+ <-1> 01/12/2026 10:44:47.040     [Info   ] - Ends Loading Component : System.Drawing 
+ <-1> 01/12/2026 10:44:47.042     [Info   ] - Starts Loading Component : System 
+ <-1> 01/12/2026 10:44:47.069     [Info   ] - Ends Loading Component : System 
+ <-1> 01/12/2026 10:44:47.071     [Info   ] - Starts Loading Component : System.Data 
+ <-1> 01/12/2026 10:44:47.095     [Info   ] - Ends Loading Component : System.Data 
+ <-1> 01/12/2026 10:44:47.098     [Info   ] - Starts Loading Component : Microsoft.Office.Interop.Excel 
+ <-1> 01/12/2026 10:44:47.124     [Info   ] - Ends Loading Component : Microsoft.Office.Interop.Excel 
+ <-1> 01/12/2026 10:44:47.126     [Info   ] - Starts Loading Component : Microsoft.CSharp 
+ <-1> 01/12/2026 10:44:47.143     [Info   ] - Ends Loading Component : Microsoft.CSharp 
+ <-1> 01/12/2026 10:44:47.145     [Info   ] - Starts Loading Component : System.Core 
+ <-1> 01/12/2026 10:44:47.157     [Info   ] - Ends Loading Component : System.Core 
+ <-1> 01/12/2026 10:44:47.180     [Info   ] - Ends Loading Component : C:\Temp\412Auto\Add_On\UserFunctionality\UserFunctionality.ecf 
+ <-1> 01/12/2026 10:44:47.190     [Info   ] -   License file: "C:\Temp\412Auto\license.dat", License feature: 'MGCSTK'.
+ <-1> 01/12/2026 10:44:47.193     [Info   ] -   Project opened successfully. 
+ <-1> 01/12/2026 10:47:00.686     [Info   ] - Starts Loading Component : C:\Temp\412Auto\Add_On\UserFunctionality\UserFunctionality.ecf 
+ <-1> 01/12/2026 10:47:00.710     [Info   ] - Starts Loading Component : System.Windows.Forms 
+ <-1> 01/12/2026 10:47:00.730     [Info   ] - Ends Loading Component : System.Windows.Forms 
+ <-1> 01/12/2026 10:47:00.733     [Info   ] - Starts Loading Component : System.Drawing 
+ <-1> 01/12/2026 10:47:00.749     [Info   ] - Ends Loading Component : System.Drawing 
+ <-1> 01/12/2026 10:47:00.751     [Info   ] - Starts Loading Component : System 
+ <-1> 01/12/2026 10:47:00.769     [Info   ] - Ends Loading Component : System 
+ <-1> 01/12/2026 10:47:00.770     [Info   ] - Starts Loading Component : System.Data 
+ <-1> 01/12/2026 10:47:00.784     [Info   ] - Ends Loading Component : System.Data 
+ <-1> 01/12/2026 10:47:00.785     [Info   ] - Starts Loading Component : Microsoft.Office.Interop.Excel 
+ <-1> 01/12/2026 10:47:00.799     [Info   ] - Ends Loading Component : Microsoft.Office.Interop.Excel 
+ <-1> 01/12/2026 10:47:00.800     [Info   ] - Starts Loading Component : Microsoft.CSharp 
+ <-1> 01/12/2026 10:47:00.809     [Info   ] - Ends Loading Component : Microsoft.CSharp 
+ <-1> 01/12/2026 10:47:00.810     [Info   ] - Starts Loading Component : System.Core 
+ <-1> 01/12/2026 10:47:00.820     [Info   ] - Ends Loading Component : System.Core 
+ <-1> 01/12/2026 10:47:00.837     [Info   ] - Ends Loading Component : C:\Temp\412Auto\Add_On\UserFunctionality\UserFunctionality.ecf 
+ <-1> 01/12/2026 10:47:00.842     [Info   ] -   License file: "C:\Temp\412Auto\license.dat", License feature: 'MGCSTK'.
+ <-1> 01/12/2026 10:47:00.844     [Info   ] -   Project opened successfully. 
